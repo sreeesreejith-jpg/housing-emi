@@ -17,12 +17,12 @@ body {
     font-family: 'Outfit', sans-serif;
     background-color: var(--bg-dark);
     color: var(--text-main);
-    height: 100vh;
+    min-height: 100vh;
     display: flex;
     justify-content: center;
-    align-items: center;
-    overflow: hidden;
-    /* No scroll */
+    align-items: flex-start;
+    padding: 1rem 0;
+    overflow-y: auto;
 }
 
 .background-animate {
@@ -169,6 +169,10 @@ input[type=number] {
 }
 
 @media (max-width: 480px) {
+    .container.compact-mode {
+        padding: 1.5rem 1rem;
+    }
+
     .compact-grid {
         grid-template-columns: 1fr;
         gap: 0.5rem;
